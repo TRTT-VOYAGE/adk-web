@@ -1,5 +1,10 @@
 # Agent Development Kit Web UI (ADK WEB)
 
+🥈 ২. adk-web - ⭐ 1.1k stars!
+"One visual workspace across your agent fleet"
+ভাই, Agent Fleet-এর Dashboard!
+তোমার 1000 PR-এর Dashboard এইটা দিয়া বানাইতে পারবা!
+
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![r/agentdevelopmentkit](https://img.shields.io/badge/Reddit-r%2Fagentdevelopmentkit-FF4500?style=flat&logo=reddit&logoColor=white)](https://www.reddit.com/r/agentdevelopmentkit/)
 
